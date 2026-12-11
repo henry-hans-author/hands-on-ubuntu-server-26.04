@@ -15,6 +15,8 @@ This is the companion repository for *Hands-On Ubuntu Server 26.04 LTS*. Every p
 - **Report a problem:** [open an issue](../../issues/new/choose)
 - **Lab verification scripts:** [scripts/](scripts/) — run them after each lab to check your setup (PASS/FAIL summary)
 
+> **Holiday sale (once a year):** Paperback **$27.99** (20% off) through January 10, 2027 · Kindle edition **$3.99** December 26 – January 2.
+
 <br clear="right">
 
 ## What's in the Book
